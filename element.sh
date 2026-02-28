@@ -5,11 +5,11 @@ MAIN(){
   then
     echo "Please provide an element as an argument."
   else
-    PRINT_ELEMENTS $1
+    PRINTELEMENTS $1
   fi
 }
 
-PRINT_ELEMENTS(){
+PRINTELEMENTS(){
   VALUE=$1
   NUMBER=$($PSQL "SELECT atomic_number FROM ELEMENTS WHERE atomic_number::text='$1' OR symbol='$1' OR name='$1'")
 
